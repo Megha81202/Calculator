@@ -1,4 +1,5 @@
 print("Hello!")
+def Calculator():
 x = float(input("Enter the first digit : "))
 y = float(input("Enter the second digit : "))
 
@@ -20,3 +21,8 @@ elif operation== "/" :
      print("x divided by y is", div)
 else:
   print("Invalid INPUT")
+
+print("Thankyou for using Calculator!")
+
+decision = str(input("Do you want to use the calculator again? (Yes/no)"))
+while decision=="Yes" or decision=="yes":
